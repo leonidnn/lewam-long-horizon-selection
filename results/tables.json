@@ -1,0 +1,201 @@
+{
+ "heldout_first_decision": {
+  "episodes": 50,
+  "present": 20,
+  "picked": 2,
+  "random": 1.5
+ },
+ "heldout_first_decision_end_of_plan": {
+  "episodes": 50,
+  "present": 20,
+  "picked": 1,
+  "random": 0.96875
+ },
+ "heldout_closed_loop": {
+  "episodes": 50,
+  "learned": 1,
+  "privileged": 18,
+  "privileged_only": 17,
+  "learned_only": 0,
+  "mcnemar_p": 1.52587890625e-05,
+  "diff": 0.34,
+  "diff_ci": [
+   0.22,
+   0.48
+  ]
+ },
+ "heldout_privileged_success_without_reaching_first_pool": {
+  "successes": 18,
+  "from_pools_without_reaching": 5
+ },
+ "tasks": {
+  "puzzle": {
+   "first_decision": {
+    "episodes": 75,
+    "present": 28,
+    "picked": 1,
+    "random": 2.125
+   },
+   "closed_loop": {
+    "episodes": 75,
+    "learned": 2,
+    "privileged": 26,
+    "privileged_only": 24,
+    "learned_only": 0,
+    "mcnemar_p": 1.1920928955078125e-07,
+    "diff": 0.32,
+    "diff_ci": [
+     0.22666666666666666,
+     0.4266666666666667
+    ]
+   }
+  },
+  "pusht": {
+   "first_decision": {
+    "episodes": 25,
+    "present": 16,
+    "picked": 3,
+    "random": 3.34375
+   },
+   "closed_loop": {
+    "episodes": 25,
+    "learned": 17,
+    "privileged": 22,
+    "privileged_only": 5,
+    "learned_only": 0,
+    "mcnemar_p": 0.0625,
+    "diff": 0.2,
+    "diff_ci": [
+     0.07900000000000035,
+     0.36
+    ]
+   }
+  },
+  "scene": {
+   "first_decision": {
+    "episodes": 25,
+    "present": 20,
+    "picked": 15,
+    "random": 9.75
+   },
+   "closed_loop": {
+    "episodes": 25,
+    "learned": 15,
+    "privileged": 22,
+    "privileged_only": 7,
+    "learned_only": 0,
+    "mcnemar_p": 0.015625,
+    "diff": 0.28,
+    "diff_ci": [
+     0.12,
+     0.44
+    ]
+   }
+  }
+ },
+ "puzzle_horizon": {
+  "25": {
+   "first_decision": {
+    "episodes": 75,
+    "present": 74,
+    "picked": 63,
+    "random": 62.84375
+   },
+   "success": 63,
+   "episodes": 75,
+   "mean_reaching": 27.175675675675677
+  },
+  "50": {
+   "first_decision": {
+    "episodes": 74,
+    "present": 63,
+    "picked": 16,
+    "random": 13.65625
+   },
+   "success": 16,
+   "episodes": 74,
+   "mean_reaching": 6.936507936507937
+  },
+  "100": {
+   "first_decision": {
+    "episodes": 75,
+    "present": 28,
+    "picked": 1,
+    "random": 2.125
+   },
+   "success": 2,
+   "episodes": 75,
+   "mean_reaching": 2.4285714285714284
+  }
+ },
+ "puzzle_n128": {
+  "episodes": 25,
+  "learned": 0,
+  "privileged": 15,
+  "privileged_only": 15,
+  "learned_only": 0,
+  "mcnemar_p": 6.103515625e-05,
+  "diff": 0.6,
+  "diff_ci": [
+   0.4,
+   0.8
+  ]
+ },
+ "real_vs_pred": {
+  "50": {
+   "decisions": 143,
+   "with_reaching": 74,
+   "argmin_real_reaches": 23,
+   "argmin_pred_reaches": 27,
+   "random": 24.59375
+  },
+  "100": {
+   "decisions": 298,
+   "with_reaching": 43,
+   "argmin_real_reaches": 6,
+   "argmin_pred_reaches": 5,
+   "random": 5.65625
+  }
+ },
+ "what_cost_tracks": {
+  "25": {
+   "decisions": 32,
+   "rho_eef": 0.6712335043988269,
+   "rho_eef_ci": [
+    0.5881382345420251,
+    0.7469990033907624
+   ],
+   "rho_buttons": 0.17560347189671288,
+   "rho_buttons_ci": [
+    0.09336565623715634,
+    0.2615129248607263
+   ]
+  },
+  "50": {
+   "decisions": 142,
+   "rho_eef": 0.4996271855596011,
+   "rho_eef_ci": [
+    0.4417506667520531,
+    0.5523549687658363
+   ],
+   "rho_buttons": -0.0028859798421857407,
+   "rho_buttons_ci": [
+    -0.05246708397184848,
+    0.04290918120423597
+   ]
+  },
+  "100": {
+   "decisions": 295,
+   "rho_eef": 0.7359918622936072,
+   "rho_eef_ci": [
+    0.7100163796362486,
+    0.7611488047320297
+   ],
+   "rho_buttons": -0.007224347498137233,
+   "rho_buttons_ci": [
+    -0.03397885851415703,
+    0.02122270641832864
+   ]
+  }
+ }
+}
