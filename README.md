@@ -8,16 +8,18 @@ On 50 new Puzzle episodes at offset 100, the first pool contains a goal-reaching
 
 ## Reproduce
 
+Run all commands from the repository root. The first two rows need no GPU and no downloads; a CPU build of torch is enough for them.
+
 | what | command | hardware, time |
 |---|---|---|
 | all tables and figures from the shipped logs | `python scripts/analyze.py && python scripts/make_figures.py` | CPU, a few seconds |
-| simulator-restore and selector tests | `python -m pytest tests` (from the repository root) | CPU |
+| simulator-restore and selector tests | `python -m pytest tests` | CPU |
 | one evaluation run | `python scripts/eval_oracle_selection.py --task puzzle --goal_offset 100 --select learned --out results/puzzle_h100.npz` | GPU, about 3-7 min per episode on an A100, 1.5-4 GB |
 
 Setup for the GPU runs:
 
 ```bash
-pip install -r requirements.txt                       # Python 3.11 + CUDA
+pip install -r requirements.txt                       # Python 3.11; CUDA torch for GPU runs
 export MUJOCO_GL=egl STABLEWM_HOME=/path/to/storage
 python scripts/download.py --task puzzle              # LeWAM checkpoint + dataset into $STABLEWM_HOME (also: scene, pusht)
 ```
